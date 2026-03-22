@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cq7p7s7rhfrlc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_186t8"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1775628374]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=250165810]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1479818394]
+position = Vector2(55, -14)
+shape = SubResource("RectangleShape2D_186t8")
